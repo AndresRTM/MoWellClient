@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router';
-import { createHealthLog } from '../services/HealthLogService';
+import { createHealthLog } from '../services/healthLogService';
 
 const nowForInput = () => {
     const now = new Date();

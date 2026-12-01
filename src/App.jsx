@@ -2,7 +2,7 @@ import { Routes, Route } from 'react-router';
 import LoginPage from './pages/Login'
 import RegisterPage from './pages/Register'
 import HomePage from './pages/Home'
-import CreateLogPage from './pages/Createlog'
+import CreateLogPage from './pages/CreateLog'
 import OverviewPage from './pages/Overview'
 import './App.css'
 import Layout from './components/Layout';

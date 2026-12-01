@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getHealthLogs, deleteHealthLog } from '../services/HealthLogService';
+import { getHealthLogs, deleteHealthLog } from '../services/healthLogService';
 const typeNames = ["Sleep", "Mood", "Stress", "Activity"];
 
 export default function Overview() {
